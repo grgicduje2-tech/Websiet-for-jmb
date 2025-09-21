@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Epic Fight Night</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('https://cdn.discordapp.com/attachments/1192983455986896918/1419376682728423606/image.png?ex=68d1890b&is=68d0378b&hm=deb857b10e0f554e2287c5ae5191339a9ee7d857851d810d7e21cf9c8d7e7235&'); /* Stadium background */
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.7);
+      min-height: 100vh;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    h1, h2, h3 {
+      text-align: center;
+      text-shadow: 2px 2px 4px #000;
+    }
+
+    .fighters {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      margin: 50px 0;
+    }
+
+    .fighters img {
+      width: 200px;
+      border: 3px solid #fff;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .fighters img:hover {
+      transform: scale(1.1);
+    }
+
+    .stadium-details {
+      text-align: center;
+      margin: 30px 0;
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+
+    .book-tickets {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      margin: 0 auto 50px auto;
+    }
+
+    .book-tickets input, 
+    .book-tickets select, 
+    .book-tickets button {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border-radius: 5px;
+      border: none;
+      font-size: 1em;
+    }
+
+    .book-tickets button {
+      background-color: #ff0000;
+      color: #fff;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>Epic Fight Night</h1>
+
+    <div class="fighters">
+      <div>
+        <img src="fighter1.png" alt="JMB">
+        <p>Fighter 1</p>
+      </div>
+      <div>
+        <img src="fighter2.png" alt="Johan">
+        <p>Fighter 2</p>
+      </div>
+    </div>
+
+    <div class="stadium-details">
+      <h2>Stadium Details</h2>
+      <p><strong>Venue:</strong> Grand Arena Stadium</p>
+      <p><strong>Location:</strong> Tullamore, Ireland</p>
+      <p><strong>Date:</strong> September 27, 2025</p>
+      <p><strong>Time:</strong> 7:00 PM</p>
+      <p>Come watch an unforgettable fight night live at the Open Leinster WKO!</p>
+    </div>
+
+    <div class="book-tickets">
+      <h2>Book Your Tickets</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <select required>
+          <option value="">Select Ticket Type</option>
+          <option value="standard">Standard - €50</option>
+          <option value="vip">VIP - €100</option>
+        </select>
+        <input type="number" placeholder="Number of Tickets" min="1" max="10" required>
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
